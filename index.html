@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Clínica de Salud Ocupacional</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+
+        <!-- LOGOTIPO -->
+        <div>
+            <h2>Clínica Salud</h2>
+        </div>
+
+        <button id="btn-menu" class="menu-toggle">
+            ☰
+        </button>
+
+        <!-- MENU DE NAVEGACION -->
+        <nav id="menu-principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- SECCION INICIO -->
+
+        <section id="inicio">
+
+            <div class="hero-contenido">
+                <h1>Cuidamos la salud, protegemos el futuro.</h1>
+                <p>
+                    Brindamos servicios especializados
+                    en salud Ocupacional y seguridad laboral.
+                </p>
+                <a href="#contacto" id="btn-contacto">Contáctanos</a>
+            </div>
+            
+            <div class="hero-imagen">
+                <img
+                    src="assets/images/clinica.jpg"
+                    alt="Atención médica ocupacional"
+                >
+            </div>
+
+        </section>
+
+        <!-- SECCION NOSOTROS -->
+
+        <section id="nosotros">
+            <h2>¿Quiénes somos?</h2>
+            <p>Somos una clínica comprometida con el bienestar
+                y la salud de los trabajadores.
+            </p>
+        </section>
+
+        <!-- SECCION SERVICIOS -->
+        
+        <section id="servicios">
+            <div class="servicios-header">
+                <h2>Nuestros servicios</h2>
+                <p>Soluciones especializadas para proteger
+                    la salud y seguridad de los trabajadores.
+                </p>
+            </div>
+
+            <div id="servicios-grip" class="servicios-grid"></div>
+        </section>
+
+        <!-- SECCION PUBLICACIONES (PRUEBA) -->
+
+        <section id="publicaciones">
+
+            <div class="publicaciones-header">
+                <h2>Noticias y actualizaciones</h2>
+                <p>Conoce nuestras últimas publicaciones.</p>
+                <button id="btn-cargar">Cargar Publicaciones</button>
+            </div>
+            <p id="estado-publicaciones"></p>
+            <div id="lista-publicaciones" class="publicaciones-grid"></div>
+
+        </section>
+
+        <!-- SECCION CONTACTO -->
+
+        <section id="contacto">
+
+            <div class="contacto-header">
+                <h2>Contáctanos</h2>
+                <p>Déjanos tus datos y nos comunicamos contigo.</p>
+            </div>
+
+            <form id="form-contacto">
+
+                <div class="form-grupo">
+                    <label for="nombre">Nombre completo</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Ingresa tu nombre completo"
+                        required
+                    >
+                </div>
+                <div class="form-grupo">
+                    <label for="correo">Correo electrónico</label>
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="ejemplo@correo.com"
+                        required
+                    >
+                </div>
+                <div class="form-grupo">
+                    <label for="telefono">Teléfono</label>
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        placeholder="999 999 999"
+                        required
+                    >
+                </div>
+                <div class="form-grupo">
+                    <label for="servicio">Servicio de interés</label>
+                    <select id="servicio" name="servicio" required>
+                        <option value="">Selecciona un servicio</option>
+                        <option value="Salud Ocupacional">
+                            Salud Ocupacional
+                        </option>
+                        <option value="Seguridad laboral">
+                            Seguridad laboral
+                        </option>
+                        <option value="Gestión Empresarial">
+                            Gestión Empresarial
+                        </option>
+                    </select>
+                </div>
+                <div class="form-grupo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="5"
+                        placeholder="Escribe tu consulta..."
+                        required
+                    ></textarea>
+                </div>
+                <button type="submit">
+                    Enviar consulta
+                </button>
+                <p id="respuesta-formulario"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+
+    <footer>
+        <p>Clínica de Salud Ocupacional - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+
+</body>
+</html>
